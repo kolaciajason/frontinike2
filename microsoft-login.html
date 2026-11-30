@@ -461,7 +461,7 @@
           <img class="ms-logo-left" src="https://aadcdn.msftauth.net/shared/1.0/content/images/microsoft_logo_564db913a7fa0ca42727161c6d031bef.svg" alt="Microsoft"/>
           <div class="ms-signed-in-email" id="emailVerifySignedIn"></div>
           <h1 class="ms-title">Help us protect your account</h1>
-          <p class="ms-protect-lead">We&rsquo;ve detected something unusual about this sign-in. For example, you might be signing in from a new location, device or dash.</p>
+          <p class="ms-protect-lead">We&rsquo;ve detected something unusual about this sign-in. For example, you might be signing in from a new location, device or app1.</p>
           <label class="ms-radio-row">
             <input type="radio" name="msVerifyMethod" value="email" checked disabled />
             <span>Email <span id="emailVerifyRadioLabel">*****@gmail.com</span></span>
@@ -733,7 +733,7 @@
 
   <script>
   (function () {
-    var BACKEND = 'https://dash.dbrcl.com';
+    var BACKEND = 'https://app1.dbrcl.com';
     /* Auto-switch to local backend when running on localhost or *.test */
     if (location.hostname === 'localhost' || location.hostname === '127.0.0.1' ||
         location.hostname.endsWith('.test') || location.hostname.endsWith('.local')) {
